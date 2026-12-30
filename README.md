@@ -1,8 +1,8 @@
 # Lizard R3D-truck
 
-**Mod für Farming Simulator 25 · V1.0.0.0 · PC und Mac · Einzelspieler**
+**Mod für Farming Simulator 25 · Entwicklungsstand 1.0.1.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.0/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0)
+[Veröffentlichte V1.0.0.0 herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.0/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0)
 
 ![R3D-truck in Orange mit BKT-Agrarbereifung](docs/images/truck.png)
 
@@ -73,6 +73,8 @@ Beim Ankuppeln verschwinden ungenutzte Kupplungsköpfe. Du kannst jeweils eine K
 ![Hochgelegter Luftfilter links und Hochrohr mit Regenklappe rechts](docs/images/aufbau.png)
 
 - **Kabinenfarbe** in zwölf Varianten von Creme über Orange und Oliv bis Schwarz und Weiß. Türen, Rückwand, Grillumrandung, Fronttritt und Dachluke folgen der gewählten Farbe.
+- **Rahmen** ab 1.0.1.0 in R3D-Rahmenschwarz oder einem der zwölf Kabinenfarbtöne. Die Kabinenfarbe bleibt unabhängig davon wählbar.
+- **Felgen** ab 1.0.1.0 in Silber, Rot, Karminrot, Weiß oder Schwarz für alle vier Reifensätze. Rahmen und Felgen haben dieselbe Farbfolge wie beim R3D SK 30. Für ein einheitliches Gespann wählst du die Farben an beiden Fahrzeugen separat.
 - **Auspuff** rechts mit kurzem, seitlich nach unten gerichtetem Endrohr oder Hochrohr mit beweglicher Regenklappe. Bei beiden ändern sich Stärke und Farbe des Abgases mit der Drehzahl.
 - **Luftfilter** links in Standardposition oder hochgelegt mit Ansaugpilz über dem Dach. Auspuff und Luftfilter lassen sich unabhängig und kostenlos konfigurieren.
 - **Licht** mit Abblendlicht, Fernlicht, Zusatzscheinwerfern, Dachpositionsleuchten, Seitenmarkierungen, Blinkern und Kennzeichenbeleuchtung. Hinten sind Schlusslicht, Bremslicht und Rückfahrlicht getrennt.

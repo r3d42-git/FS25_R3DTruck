@@ -39,6 +39,7 @@
     <mapHotspot type="TRUCK" />
   </base>
   <wheels>
+    <rimMaterial materialTemplateName="RIM_DEFAULT" />
     <wheelConfigurations>
       <wheelConfiguration name="4×2 / 4×4 AUTO" price="0" brand="CONTINENTAL" saveId="CONTINENTAL_4X2">
         <wheels autoRotateBackSpeed="2.1" differentialIndex="1">
@@ -543,6 +544,29 @@
     <baseColorConfiguration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
     <material materialSlotName="fw_cabPaint" materialTemplateUseColorOnly="true" />
   </baseColorConfigurations>
+  <designColorConfigurations useDefaultColors="false" title="$l10n_r3dFrame">
+    <designColorConfiguration color="0.043 0.051 0.062" name="$l10n_r3dTruckBlack" isDefault="true" />
+    <designColorConfiguration color="0.84 0.816 0.748" name="$l10n_ui_colorBeige" />
+    <designColorConfiguration color="SHARED_RED1" name="$l10n_ui_colorRed" />
+    <designColorConfiguration color="SHARED_REDCRIMSON" name="$l10n_ui_colorRedCrimson" />
+    <designColorConfiguration color="MERCEDES_UNIMOG_ORANGE" name="$l10n_ui_colorOrange" />
+    <designColorConfiguration color="SHARED_BLUE1" name="$l10n_ui_colorBlueNavy" />
+    <designColorConfiguration color="BUEHRER_GREEN1" name="$l10n_ui_colorGreen" />
+    <designColorConfiguration color="LIZARD_OLIVE1" name="$l10n_ui_colorGreenOlive" />
+    <designColorConfiguration color="SHARED_YELLOW1" name="$l10n_ui_colorYellow" />
+    <designColorConfiguration color="SHARED_SILVER" name="$l10n_ui_colorSilver" />
+    <designColorConfiguration color="SHARED_GREYDARK" name="$l10n_ui_colorGreyDark" />
+    <designColorConfiguration color="SHARED_BLACKJET" name="$l10n_ui_colorBlackJet" />
+    <designColorConfiguration color="SHARED_WHITE2" name="$l10n_ui_colorWhite" />
+    <material materialSlotName="fw_truckRahmenlack" materialTemplateUseColorOnly="true" />
+  </designColorConfigurations>
+  <rimColorConfigurations useDefaultColors="false">
+    <rimColorConfiguration materialTemplateName="RIM_DEFAULT" />
+    <rimColorConfiguration materialTemplateName="SHARED_RED1" />
+    <rimColorConfiguration materialTemplateName="SHARED_REDCRIMSON" />
+    <rimColorConfiguration materialTemplateName="RIM_CONFIGURATION_WHITE" />
+    <rimColorConfiguration materialTemplateName="RIM_CONFIGURATION_BLACK" />
+  </rimColorConfigurations>
   <i3dMappings>
     <i3dMapping id="AuxHigh" node="0&gt;6|11" />
     <i3dMapping id="BlinkLeft" node="0&gt;6|12" />
