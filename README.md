@@ -1,8 +1,8 @@
 # Lizard R3D-truck
 
-**Mod für Farming Simulator 25 · Entwicklungsstand 1.0.1.0 · PC und Mac · Einzelspieler**
+**Mod für Farming Simulator 25 · V1.0.1.0 · PC und Mac · Einzelspieler**
 
-[Veröffentlichte V1.0.0.0 herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.0/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release V1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.1/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release v1.0.1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.1)
 
 ![R3D-truck in Orange mit BKT-Agrarbereifung](docs/images/truck.png)
 
@@ -12,7 +12,7 @@ Mit dem Kartoffelauflieger vom Feld zum Verkauf, danach mit dem Drehschemel zur�
 
 ## Installation
 
-1. Lade die Datei **FS25_R3DTruck.zip** aus dem [Release](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0) herunter. Die von GitHub angebotenen Quellcode-Archive sind für die Entwicklung gedacht.
+1. Lade die Datei **FS25_R3DTruck.zip** aus dem [Release](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.1) herunter. Die von GitHub angebotenen Quellcode-Archive sind für die Entwicklung gedacht.
 2. Lege die ZIP ungeöffnet in den Ordner `mods` deines LS25-Profils. Behalte nur eine Version des Trucks im Ordner.
 3. Aktiviere **R3D-truck** bei der Spielstandauswahl. Im Shop findest du ihn unter **Fahrzeuge → LKW → Lizard R3D-truck**.
 
@@ -73,8 +73,8 @@ Beim Ankuppeln verschwinden ungenutzte Kupplungsköpfe. Du kannst jeweils eine K
 ![Hochgelegter Luftfilter links und Hochrohr mit Regenklappe rechts](docs/images/aufbau.png)
 
 - **Kabinenfarbe** in zwölf Varianten von Creme über Orange und Oliv bis Schwarz und Weiß. Türen, Rückwand, Grillumrandung, Fronttritt und Dachluke folgen der gewählten Farbe.
-- **Rahmen** ab 1.0.1.0 in R3D-Rahmenschwarz oder einem der zwölf Kabinenfarbtöne. Die Kabinenfarbe bleibt unabhängig davon wählbar.
-- **Felgen** ab 1.0.1.0 in Silber, Rot, Karminrot, Weiß oder Schwarz für alle vier Reifensätze. Rahmen und Felgen haben dieselbe Farbfolge wie beim R3D SK 30. Für ein einheitliches Gespann wählst du die Farben an beiden Fahrzeugen separat.
+- **Rahmen** in 13 Farben. Du kannst R3D-Rahmenschwarz oder einen der zwölf Kabinenfarbtöne wählen, unabhängig von der Farbe des Fahrerhauses.
+- **Felgen** in Silber, Rot, Karminrot, Weiß oder Schwarz für alle vier Reifensätze. Rahmen und Felgen haben dieselbe Farbfolge wie beim R3D SK 30. Für ein einheitliches Gespann wählst du die Farben an beiden Fahrzeugen separat.
 - **Auspuff** rechts mit kurzem, seitlich nach unten gerichtetem Endrohr oder Hochrohr mit beweglicher Regenklappe. Bei beiden ändern sich Stärke und Farbe des Abgases mit der Drehzahl.
 - **Luftfilter** links in Standardposition oder hochgelegt mit Ansaugpilz über dem Dach. Auspuff und Luftfilter lassen sich unabhängig und kostenlos konfigurieren.
 - **Licht** mit Abblendlicht, Fernlicht, Zusatzscheinwerfern, Dachpositionsleuchten, Seitenmarkierungen, Blinkern und Kennzeichenbeleuchtung. Hinten sind Schlusslicht, Bremslicht und Rückfahrlicht getrennt.
@@ -82,6 +82,8 @@ Beim Ankuppeln verschwinden ungenutzte Kupplungsköpfe. Du kannst jeweils eine K
 - **Kennzeichen** vorne und hinten über die Kennzeichenwahl des Spiels.
 - **Wetter** mit Tropfen auf Front- und Seitenscheiben. Zwei Scheibenwischer räumen die Frontscheibe frei. Je nach Niederschlag wechseln sie zwischen Intervall, Dauerbetrieb und schnellem Wischen.
 - **Pflege** mit Nässe, Schnee, Schmutz und Lackverschleiß. Waschen entfernt Schmutz. Kratzer und Steinschläge an Tritten, Kanten und Rahmen bleiben bis zum Neulackieren sichtbar.
+
+![R3D-truck und SK 30 in Creme mit roten Rahmen und weißen Felgen](docs/images/farbwahl.png)
 
 **Beispiel für einen Hoftruck**
 
@@ -106,6 +108,6 @@ Die GPL-Freigabe erstreckt sich nicht auf die beiden Soundpacks und ihre Aufnahm
 
 ## Für Entwickler
 
-Der Ordner [mod](mod) enthält die spielbaren Dateien. Mit `python3 build.py` (Python ab 3.10) entsteht `build/FS25_R3DTruck.zip`. Danach führt `python3 tests/run.py` mit installiertem Lua die fünf Skripttests für Soundwahl, HUD, Allrad, Scheibenwischer und Zapfwelle aus.
+Der Ordner [mod](mod) enthält die spielbaren Dateien. Mit `python3 build.py` (Python ab 3.10) entsteht `build/FS25_R3DTruck.zip`. Mit `python3 tests/run.py` prüfst du die Farbwahl in der fertigen ZIP und führst die fünf Lua-Tests für Soundwahl, HUD, Allrad, Scheibenwischer und Zapfwelle aus. Dafür muss Lua installiert sein.
 
 Die [Modellquellen](model) erzeugen mit `blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P model/generate.py` eine bearbeitbare Blender-Datei unter `build/R3D-Aufbau.blend`. Sie enthält das Fahrerhaus und die Anbauteile ohne das Fahrgestell des Grundspiels. Änderungen an dieser Studie müssen separat ins Spielmodell übertragen werden. Der ZIP-Bau verwendet die fertige I3D im Ordner `mod`.
