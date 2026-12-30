@@ -1,0 +1,1112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<i3D name="R3DTruck" version="1.6">
+  <Files>
+    <File fileId="14" filename="$data/shaders/vehicleShader.xml" />
+    <File fileId="8" filename="$data/shared/default_normal.png" />
+    <File fileId="3" filename="$data/shared/default_vmask.png" />
+    <File fileId="19" filename="$data/shared/detailLibrary/flat_normal.png" />
+    <File fileId="26" filename="$data/shared/detailLibrary/metallic/clear_diffuse.png" />
+    <File fileId="75" filename="$data/shared/detailLibrary/metallic/glass/glassHeadlight_specular.png" />
+    <File fileId="11" filename="$data/shared/white_diffuse.png" />
+    <File fileId="100" filename="polster_diffuse.png" />
+    <File fileId="101" filename="$data/shaders/mirrorShader.xml" />
+    <File filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_diffuse.png" fileId="102" />
+    <File filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_specular.png" fileId="103" />
+    <File filename="r3dTruck_vmask.png" fileId="104" />
+    <File filename="$data/shared/detailLibrary/metallic/clear_specular.png" fileId="105" />
+    <File filename="$data/shared/detailLibrary/calibrated/calibratedPaint_diffuse.png" fileId="106" />
+    <File filename="$data/shared/detailLibrary/calibrated/calibratedPaint_normal.png" fileId="107" />
+    <File filename="$data/shared/detailLibrary/calibrated/calibratedPaint_specular.png" fileId="108" />
+    <File filename="r3dTruckPaint_vmask.png" fileId="109" />
+    <File filename="$data/shared/window_diffuse.png" fileId="110" />
+    <File fileId="111" filename="r3dTruckWipeShader.xml" />
+  </Files>
+  <Materials>
+    <Material name="collision" materialId="1" diffuseColor=".5 .5 .5 1" />
+    <Material name="fw_black" materialId="2" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.013 0.016 0.018" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_rubber" materialId="3" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.024 0.027 0.029" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_steel" materialId="4" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.154 0.17 0.18" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_silver" materialId="5" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.62 0.65 0.66" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_white" materialId="6" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.91 0.92 0.89" />
+      <CustomParameter name="smoothnessScale" value=".9" />
+      <CustomParameter name="clearCoatIntensity" value=".5" />
+      <CustomParameter name="clearCoatSmoothness" value=".85" />
+      <Custommap name="detailDiffuse" fileId="106" />
+      <Custommap name="detailNormal" fileId="107" />
+      <Custommap name="detailSpecular" fileId="108" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_amber" materialId="7" diffuseColor="1 0.25 0.015 1" />
+    <Material name="fw_red" materialId="8" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.66 0.018 0.012" />
+      <CustomParameter name="smoothnessScale" value=".9" />
+      <CustomParameter name="clearCoatIntensity" value=".5" />
+      <CustomParameter name="clearCoatSmoothness" value=".85" />
+      <Custommap name="detailDiffuse" fileId="106" />
+      <Custommap name="detailNormal" fileId="107" />
+      <Custommap name="detailSpecular" fileId="108" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_grey" materialId="9" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.055 0.065 0.072" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_saddle" materialId="10" diffuseColor="0.223 0.071 0.032 1" />
+    <Material name="fw_welt" materialId="11" diffuseColor="0.088 0.025 0.009 1" />
+    <Material name="fw_oat" materialId="12" diffuseColor="0.54 0.375 0.235 1" />
+    <Material name="fw_sand" materialId="13" diffuseColor="0.39 0.246 0.137 1" />
+    <Material name="fw_headliner" materialId="14" diffuseColor="0.685 0.55 0.37 1" />
+    <Material name="fw_wovenBrown" materialId="15" diffuseColor="0.148 0.082 0.041 1" />
+    <Material name="fw_boot" materialId="16" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.042 0.035 0.029" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_enamel" materialId="17" diffuseColor="0.009 0.011 0.014 1" />
+    <Material name="fw_piping" materialId="18" diffuseColor="0.46 0.236 0.109 1" />
+    <Material name="fw_opticChrome" materialId="19" diffuseColor="0.52 0.56 0.58 1" specularColor="0.86 1 0.86" />
+    <Material name="fw_opticShade" materialId="20" diffuseColor="0.23 0.25 0.26 1" specularColor="0.86 1 0.86" />
+    <Material name="fw_opticBright" materialId="21" diffuseColor="0.83 0.87 0.91 1" specularColor="0.86 1 0.86" />
+    <Material name="fw_opticBulb" materialId="22" diffuseColor="0.96 0.89 0.73 1" />
+    <Material name="fw_opticGlass" materialId="23" diffuseColor="0.76 0.85 0.89 0.2" alphaBlending="true" specularColor="0.94 1 0" />
+    <Material name="fw_rubyShade" materialId="24" diffuseColor="0.21 0.003 0.006 1" />
+    <Material name="fw_rubyGlass" materialId="25" diffuseColor="0.64 0.006 0.008 0.38" alphaBlending="true" specularColor="0.94 1 0" />
+    <Material name="fw_amberGlass" materialId="26" diffuseColor="1 0.32 0.004 0.37" alphaBlending="true" specularColor="0.94 1 0" />
+    <Material name="fw_litTurnLeft" materialId="27" customShaderId="14" customShaderVariation="staticLight_vertex">
+      <CustomParameter name="colorScale" value="0.78 0.19 0.008" />
+      <CustomParameter name="lightIds0" value="0 0 0 0" />
+      <CustomParameter name="lightTypeBitMask" value="1" />
+      <CustomParameter name="blinkSimple" value="1 0" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="75" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="3" />
+    </Material>
+    <Material name="fw_litTurnRight" materialId="28" customShaderId="14" customShaderVariation="staticLight_vertex">
+      <CustomParameter name="colorScale" value="0.78 0.19 0.008" />
+      <CustomParameter name="lightIds0" value="0 0 0 0" />
+      <CustomParameter name="lightTypeBitMask" value="1" />
+      <CustomParameter name="blinkSimple" value="1 0" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="75" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="3" />
+    </Material>
+    <Material name="fw_cabPaint" materialId="29" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.84 0.816 0.748" />
+      <CustomParameter name="smoothnessScale" value=".9" />
+      <CustomParameter name="clearCoatIntensity" value=".5" />
+      <CustomParameter name="clearCoatSmoothness" value=".85" />
+      <Custommap name="detailDiffuse" fileId="106" />
+      <Custommap name="detailNormal" fileId="107" />
+      <Custommap name="detailSpecular" fileId="108" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="109" />
+    </Material>
+    <Material name="fw_cabGasket" materialId="30" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.014 0.016 0.019" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_cabGlass" materialId="31" alphaBlending="true" customShaderId="111">
+      <Texture fileId="110" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+      <CustomParameter name="wipeGeometry" value="0.72 -0.16 1.99795 1.04063693" />
+      <CustomParameter name="wipeBlade" value="0.1418731828 0.7655481696 0.092 1.745329252" />
+    </Material>
+    <Material name="fw_cabShade" materialId="32" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.032 0.039 0.065" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_cabMirror" materialId="33" diffuseColor="0 0 0 1" specularColor="0.5 0.5 0.5" customShaderId="101">
+      <Reflectionmap type="planar" refractiveIndex="10" bumpScale="0.1" />
+    </Material>
+    <Material name="fw_cabCloth" materialId="34" diffuseColor="1 1 1 1">
+      <Texture fileId="100" />
+    </Material>
+    <Material name="fw_cabFlute" materialId="35" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.038 0.044 0.052" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_cabDark" materialId="36" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.005 0.006 0.008" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_cabReflector" materialId="37" diffuseColor="0.57 0.62 0.65 1" specularColor="0.86 1 0.86" />
+    <Material name="fw_cabPrism" materialId="38" diffuseColor="0.69 0.81 0.87 0.21" alphaBlending="true" specularColor="0.94 1 0" />
+    <Material name="fw_cabAmberGlass" materialId="39" diffuseColor="1 0.31 0.013 0.43" alphaBlending="true" specularColor="0.94 1 0" />
+    <Material name="fw_cabAmberCup" materialId="40" diffuseColor="0.49 0.082 0.002 1" />
+    <Material name="fw_roofWarm" materialId="41" diffuseColor="1 0.85 0.56 1" emissiveColor="2.4 1.85 1.06 1" />
+    <Material name="fw_roofAmber" materialId="42" diffuseColor="1 0.27 0.005 1" emissiveColor="2 .54 .01 1" />
+    <Material name="fw_cabHeadlightGlass" materialId="43" diffuseColor="0.78 0.86 0.89 0.19" alphaBlending="true" specularColor="0.94 1 0" />
+    <Material name="fw_cabHeadlightRim" materialId="44" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.38 0.405 0.41" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankAlloy" materialId="45" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.58 0.605 0.62" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankWeld" materialId="46" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.38 0.405 0.42" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankRubber" materialId="47" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.016 0.019 0.022" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankBand" materialId="48" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.115 0.133 0.15" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankSteel" materialId="49" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.5 0.525 0.54" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankCap" materialId="50" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.035 0.04 0.043" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_tankAmber" materialId="51" diffuseColor="1 0.235 0.009 1" />
+    <Material name="fw_typeBlack" materialId="52" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.009 0.01 0.014" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_dashPad" materialId="53" diffuseColor="0.048 0.053 0.054 1" />
+    <Material name="fw_dashRim" materialId="54" diffuseColor="0.096 0.105 0.106 1" />
+    <Material name="fw_dashFace" materialId="55" diffuseColor="0.012 0.013 0.014 1" />
+    <Material name="fw_dashIvory" materialId="56" diffuseColor="0.9 0.83 0.66 1" />
+    <Material name="fw_dashNeedle" materialId="57" diffuseColor="1 0.61 0.143 1" />
+    <Material name="fw_dashGlass" materialId="58" diffuseColor="0.38 0.47 0.52 0.057" alphaBlending="true" specularColor="0.08 1 0" />
+    <Material name="fw_dashGreen" materialId="59" diffuseColor="0.07 0.39 0.11 1" />
+    <Material name="fw_dashWine" materialId="60" diffuseColor="0.24 0.018 0.009 1" />
+    <Material name="fw_dashAmber" materialId="61" diffuseColor="0.56 0.128 0.012 1" />
+    <Material name="fw_dashSwitch" materialId="62" diffuseColor="0.026 0.028 0.029 1" />
+    <Material name="fw_dashScale" materialId="63" diffuseColor="0.9 0.83 0.66 1" />
+    <Material name="fw_dashGlyph" materialId="64" diffuseColor="0.26 0.224 0.183 1" />
+    <Material name="fw_lensRed" materialId="65" diffuseColor="0.073 0.008 0.004 1" />
+    <Material name="fw_lensGreen" materialId="66" diffuseColor="0.005 0.047 0.016 1" />
+    <Material name="fw_lensBlue" materialId="67" diffuseColor="0.008 0.02 0.067 1" />
+    <Material name="fw_lensAmber" materialId="68" diffuseColor="0.109 0.037 0.006 1" />
+    <Material name="fw_airYellow" materialId="69" diffuseColor="0.97 0.55 0.009 1" />
+    <Material name="fw_airRed" materialId="70" diffuseColor="0.72 0.026 0.015 1" />
+    <Material name="fw_tailRed" materialId="71" customShaderId="14" customShaderVariation="staticLight_vertex">
+      <CustomParameter name="colorScale" value="0.153 0.003 0.006" />
+      <CustomParameter name="lightIds0" value="0 0 0 0" />
+      <CustomParameter name="lightTypeBitMask" value="0" />
+      <CustomParameter name="blinkSimple" value="1 0" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="75" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="3" />
+    </Material>
+    <Material name="fw_stopRed" materialId="72" customShaderId="14" customShaderVariation="staticLight_vertex">
+      <CustomParameter name="colorScale" value="0.153 0.003 0.006" />
+      <CustomParameter name="lightIds0" value="0 0 0 0" />
+      <CustomParameter name="lightTypeBitMask" value="0" />
+      <CustomParameter name="blinkSimple" value="1 0" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="75" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="3" />
+    </Material>
+    <Material name="fw_reverseWhite" materialId="73" customShaderId="14" customShaderVariation="staticLight_vertex">
+      <CustomParameter name="colorScale" value="0.39 0.42 0.46" />
+      <CustomParameter name="lightIds0" value="0 0 0 0" />
+      <CustomParameter name="lightTypeBitMask" value="0" />
+      <CustomParameter name="blinkSimple" value="1 0" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="75" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="3" />
+    </Material>
+    <Material name="fw_rearWine" materialId="74" diffuseColor="0.103 0.002 0.003 1" />
+    <Material name="fw_rearOchre" materialId="75" diffuseColor="0.23 0.046 0.001 1" />
+    <Material name="fw_ptoYellow" materialId="76" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.94 0.53 0.024" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_exhaustSteel" materialId="77" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.225 0.222 0.21" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_exhaustSatin" materialId="78" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.362 0.373 0.385" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_exhaustEdge" materialId="79" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.58 0.585 0.57" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_exhaustSoot" materialId="80" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.009 0.008 0.007" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_airCleaner" materialId="81" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.039 0.042 0.044" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_truckRahmenlack" materialId="82" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.043 0.051 0.062" />
+      <CustomParameter name="smoothnessScale" value=".9" />
+      <CustomParameter name="clearCoatIntensity" value=".5" />
+      <CustomParameter name="clearCoatSmoothness" value=".85" />
+      <Custommap name="detailDiffuse" fileId="106" />
+      <Custommap name="detailNormal" fileId="107" />
+      <Custommap name="detailSpecular" fileId="108" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="109" />
+    </Material>
+    <Material name="fw_truckGummi" materialId="83" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.017 0.019 0.021" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_truckBernstein" materialId="84" diffuseColor="0.95 0.21 0.01 1" />
+    <Material name="fw_truckKunststoff" materialId="85" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.034 0.039 0.045" />
+      <CustomParameter name="smoothnessScale" value=".57" />
+      <Custommap name="detailDiffuse" fileId="102" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="103" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_truckReflektor" materialId="86" diffuseColor="0.84 0.84 0.83 1" />
+    <Material name="fw_truckRuecklicht" materialId="87" diffuseColor="0.58 0.009 0.006 1" />
+    <Material name="fw_truckAluminium" materialId="88" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.46 0.49 0.52" />
+      <CustomParameter name="smoothnessScale" value=".73" />
+      <Custommap name="detailDiffuse" fileId="26" />
+      <Custommap name="detailNormal" fileId="19" />
+      <Custommap name="detailSpecular" fileId="105" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_truckMotor" materialId="89" customShaderId="14">
+      <CustomParameter name="colorScale" value="0.035 0.123 0.09" />
+      <CustomParameter name="smoothnessScale" value=".9" />
+      <CustomParameter name="clearCoatIntensity" value=".5" />
+      <CustomParameter name="clearCoatSmoothness" value=".85" />
+      <Custommap name="detailDiffuse" fileId="106" />
+      <Custommap name="detailNormal" fileId="107" />
+      <Custommap name="detailSpecular" fileId="108" />
+      <Texture fileId="11" />
+      <Normalmap fileId="8" />
+      <Glossmap fileId="104" />
+    </Material>
+    <Material name="fw_beam" materialId="90" diffuseColor="1 0.94 0.77 1" emissiveColor="4 3.7 3 1" />
+    <Material name="fw_LampentestParkGlas" materialId="91" diffuseColor=".006 .004 .002 1" emissiveColor="1.12 0.014 0.006 1" />
+    <Material name="fw_LampentestParkSymbol" materialId="92" diffuseColor=".006 .004 .002 1" emissiveColor="3.1 0.51 0.19 1" />
+    <Material name="fw_LampentestLuftGlas" materialId="93" diffuseColor=".006 .004 .002 1" emissiveColor="1.21 0.27 0.005 1" />
+    <Material name="fw_LampentestLuftSymbol" materialId="94" diffuseColor=".006 .004 .002 1" emissiveColor="3.1 1.71 0.26 1" />
+    <Material name="fw_LampeLinksLinksGlas" materialId="95" diffuseColor=".006 .004 .002 1" emissiveColor="0.012 0.68 0.054 1" />
+    <Material name="fw_LampeLinksLinksSymbol" materialId="96" diffuseColor=".006 .004 .002 1" emissiveColor="0.46 2.95 0.49 1" />
+    <Material name="fw_LampeFernFernGlas" materialId="97" diffuseColor=".006 .004 .002 1" emissiveColor="0.016 0.138 1.29 1" />
+    <Material name="fw_LampeFernFernSymbol" materialId="98" diffuseColor=".006 .004 .002 1" emissiveColor="0.56 1.59 3.8 1" />
+    <Material name="fw_LichtZeigerSpeed" materialId="99" diffuseColor=".006 .004 .002 1" emissiveColor="1.46 0.51 0.082 1" />
+    <Material name="fw_SkalenDruck" materialId="100" diffuseColor=".006 .004 .002 1" emissiveColor="1.03 0.54 0.174 1" />
+    <Material name="fw_cabGasket_dry" materialId="101" diffuseColor="0.014 0.016 0.019 1" />
+    <Material name="fw_silver_dry" materialId="102" diffuseColor="0.62 0.65 0.66 1" />
+    <Material name="fw_steel_dry" materialId="103" diffuseColor="0.154 0.17 0.18 1" />
+    <Material name="fw_cabDark_dry" materialId="104" diffuseColor="0.005 0.006 0.008 1" />
+    <Material name="fw_black_dry" materialId="105" diffuseColor="0.013 0.016 0.018 1" />
+    <Material name="fw_cabFlute_dry" materialId="106" diffuseColor="0.038 0.044 0.052 1" />
+    <Material name="fw_grey_dry" materialId="107" diffuseColor="0.055 0.065 0.072 1" />
+    <Material name="fw_rubber_dry" materialId="108" diffuseColor="0.024 0.027 0.029 1" />
+    <Material name="fw_boot_dry" materialId="109" diffuseColor="0.042 0.035 0.029 1" />
+    <Material name="fw_red_dry" materialId="110" diffuseColor="0.66 0.018 0.012 1" />
+  </Materials>
+  <Shapes externalShapesFile="r3dTruck.i3d.shapes" />
+  <Scene>
+    <Shape name="fh16_main_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" clipDistance="300" nodeId="1">
+      <Shape name="colPart4x2Part01" translation="0 1.125694 -1.506271" shapeId="237" compoundChild="true" density="0.001" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="570" />
+      <Shape name="colPartCabin" translation="0 2.270 3.47" shapeId="242" compoundChild="true" density="0.001" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="575" />
+      <Shape name="exactFillRootNodeFuel" translation="0 0.91721 0.765176" shapeId="232" kinematic="true" compound="true" collisionFilterGroup="0x40000000" collisionFilterMask="0x20000000" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" nodeId="555" />
+      <TransformGroup name="wheelsBack01" translation="0 0.846394 -0.740077" nodeId="2000">
+        <TransformGroup name="wheelBack01Left" translation="0.77 0 0" nodeId="2001" />
+        <TransformGroup name="wheelBack01Right" translation="-0.77 0 0" nodeId="2002" />
+      </TransformGroup>
+      <TransformGroup name="steeringCenterNode" nodeId="2003" translation="0 0 -0.74" />
+      <TransformGroup name="componentJointAxle" translation="0 0.827918 3.066002" nodeId="2004" />
+      <TransformGroup name="chassis" nodeId="2013" translation="0.000000 0.296394 0.000000">
+        <TransformGroup name="FW_Chassis" nodeId="950">
+          <Shape name="Chassis_truckRahmenlack" shapeId="529" nodeId="951" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckRahmenlack_20000" shapeId="530" nodeId="952" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckBernstein" shapeId="532" nodeId="953" materialIds="84" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckKunststoff" shapeId="533" nodeId="954" materialIds="85" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckReflektor" shapeId="534" nodeId="955" materialIds="86" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckGummi" shapeId="535" nodeId="956" materialIds="83" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckRuecklicht" shapeId="536" nodeId="957" materialIds="87" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckAluminium" shapeId="539" nodeId="958" materialIds="88" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Chassis_truckMotor" shapeId="540" nodeId="959" materialIds="89" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="airRed_detached" nodeId="821">
+          <Shape name="airRed_detached_cabGasket" shapeId="436" nodeId="822" materialIds="101" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="airRed_detached_silver" shapeId="437" nodeId="823" materialIds="102" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="airRed_detached_airRed" shapeId="438" nodeId="824" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="airRed_detached_steel" shapeId="439" nodeId="825" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="airYellow_detached" nodeId="826">
+          <Shape name="airYellow_detached_cabGasket" shapeId="441" nodeId="827" materialIds="101" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="airYellow_detached_silver" shapeId="442" nodeId="828" materialIds="102" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="airYellow_detached_airYellow" shapeId="443" nodeId="829" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="airYellow_detached_steel" shapeId="444" nodeId="830" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="electric01_contacts" nodeId="813">
+          <Shape name="electric01_contacts_cabDark" shapeId="429" nodeId="814" materialIds="104" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="electric01_contacts_steel" shapeId="430" nodeId="815" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="electric01_contacts_black" shapeId="431" nodeId="816" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="electric02_contacts" nodeId="817">
+          <Shape name="electric02_contacts_cabDark" shapeId="432" nodeId="818" materialIds="104" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="electric02_contacts_steel" shapeId="433" nodeId="819" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="electric02_contacts_black" shapeId="434" nodeId="820" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="column" nodeId="2031" translation="0.631000 2.140000 3.765000" rotation="-26 0 0">
+          <TransformGroup name="steeringWheel" nodeId="722">
+            <Shape name="Lenkrad_enamel" shapeId="363" nodeId="723" materialIds="17" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            <Shape name="Lenkrad_steel" shapeId="364" nodeId="724" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            <Shape name="Lenkrad_black" shapeId="365" nodeId="725" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            <Shape name="Lenkrad_silver" shapeId="366" nodeId="726" materialIds="102" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            <TransformGroup name="playerLeftHandTarget" translation="0.230500 0.000000 -0.015000" rotation="-8.271249 -28.150311 -104.730896" nodeId="2032" />
+            <TransformGroup name="playerRightHandTarget" translation="-0.230000 0.000000 -0.022000" rotation="-0.580057 28.201826 101.517433" nodeId="2033" />
+          </TransformGroup>
+        </TransformGroup>
+        <Shape name="LowBeam" shapeId="541" nodeId="967" materialIds="90" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
+        <Shape name="Tail" shapeId="544" nodeId="973" materialIds="71" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="true" />
+        <Shape name="RoofPosition" shapeId="328" nodeId="679" materialIds="41" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
+        <Shape name="RoofCorner" shapeId="329" nodeId="681" materialIds="42" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
+        <Shape name="TankMarker" shapeId="548" nodeId="981" materialIds="42" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
+        <Shape name="AuxHigh" shapeId="542" nodeId="969" materialIds="90" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="false" />
+        <Shape name="BlinkLeft" shapeId="543" nodeId="971" materialIds="27" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="true" />
+        <Shape name="BlinkRight" shapeId="547" nodeId="979" materialIds="28" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="true" />
+        <Shape name="Brake" shapeId="545" nodeId="975" materialIds="72" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="true" />
+        <Shape name="Reverse" shapeId="546" nodeId="977" materialIds="73" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" visibility="true" />
+        <Shape name="mirrorLeft" shapeId="318" nodeId="667" materialIds="33" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" translation="1.454000 2.462000 3.952000" rotation="-90.087281 26.950347 0.000000" />
+        <Shape name="mirrorRight" shapeId="315" nodeId="663" materialIds="33" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" translation="-1.454000 2.553000 4.111000" rotation="-93.994789 -34.737536 0.000000" />
+        <Shape name="mirrorRightLower" shapeId="316" nodeId="665" materialIds="33" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" translation="-1.454000 2.232000 4.111000" rotation="-104.039452 -33.887070 0.000000" />
+        <TransformGroup name="Lampentest" nodeId="2065" visibility="false" translation="0 0.00011151 -0.00020116">
+          <Shape name="LampentestParkGlas" shapeId="379" nodeId="2067" materialIds="91" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestParkSymbol" shapeId="380" nodeId="2068" materialIds="92" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestLuftGlas" shapeId="381" nodeId="2072" materialIds="93" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestLuftSymbol" shapeId="382" nodeId="2073" materialIds="94" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestBatterieGlas" shapeId="383" nodeId="2076" materialIds="91" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestBatterieSymbol" shapeId="384" nodeId="2077" materialIds="92" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestWasserGlas" shapeId="391" nodeId="2088" materialIds="91" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestWasserSymbol" shapeId="392" nodeId="2089" materialIds="92" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestOelGlas" shapeId="393" nodeId="2092" materialIds="91" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampentestOelSymbol" shapeId="394" nodeId="2093" materialIds="92" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampePark" nodeId="2066" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeParkParkGlas" shapeId="379" nodeId="2069" materialIds="91" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeParkParkSymbol" shapeId="380" nodeId="2070" materialIds="92" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampeLuft" nodeId="2071" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeLuftLuftGlas" shapeId="381" nodeId="2074" materialIds="93" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeLuftLuftSymbol" shapeId="382" nodeId="2075" materialIds="94" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampeLinks" nodeId="2078" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeLinksLinksGlas" shapeId="385" nodeId="2079" materialIds="95" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeLinksLinksSymbol" shapeId="386" nodeId="2080" materialIds="96" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampeFern" nodeId="2081" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeFernFernGlas" shapeId="387" nodeId="2082" materialIds="97" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeFernFernSymbol" shapeId="388" nodeId="2083" materialIds="98" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampeRechts" nodeId="2084" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeRechtsRechtsGlas" shapeId="389" nodeId="2085" materialIds="95" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeRechtsRechtsSymbol" shapeId="390" nodeId="2086" materialIds="96" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampeWasser" nodeId="2087" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeWasserWasserGlas" shapeId="391" nodeId="2090" materialIds="91" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeWasserWasserSymbol" shapeId="392" nodeId="2091" materialIds="92" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LampeWarn" nodeId="2094" visibility="false" translation="0 0.00008727 -0.00015743">
+          <Shape name="LampeWarnWarnGlas" shapeId="395" nodeId="2095" materialIds="93" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+          <Shape name="LampeWarnWarnSymbol" shapeId="396" nodeId="2096" materialIds="94" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="LichtSkalen" nodeId="2103" visibility="false" translation="0 0.00008242 -0.00014869">
+          <Shape name="SkalenDruck" shapeId="374" nodeId="2104" materialIds="100" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" />
+        </TransformGroup>
+        <TransformGroup name="WischerLinksLager" nodeId="2105" translation="0.72 1.99795 4.554598485" rotation="-16.06467538 0 0">
+          <TransformGroup name="WischerLinks" nodeId="2106" rotation="0 0 0">
+            <TransformGroup name="FW_WischerLinks" nodeId="795" rotation="16.06467538 0 0" translation="-0.72 -0.6595711986 -4.929618382">
+              <Shape name="WischerLinks_black" shapeId="416" nodeId="796" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+              <Shape name="WischerLinks_grey" shapeId="417" nodeId="797" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+              <Shape name="WischerLinks_cabGasket" shapeId="418" nodeId="798" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+              <Shape name="WischerLinks_cabFlute" shapeId="419" nodeId="799" materialIds="35" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            </TransformGroup>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="WischerRechtsLager" nodeId="2107" translation="-0.16 1.99795 4.554598485" rotation="-16.06467538 0 0">
+          <TransformGroup name="WischerRechts" nodeId="2108" rotation="0 0 0">
+            <TransformGroup name="FW_WischerRechts" nodeId="800" rotation="16.06467538 0 0" translation="0.16 -0.6595711986 -4.929618382">
+              <Shape name="WischerRechts_black" shapeId="420" nodeId="801" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+              <Shape name="WischerRechts_grey" shapeId="421" nodeId="802" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+              <Shape name="WischerRechts_cabGasket" shapeId="422" nodeId="803" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+              <Shape name="WischerRechts_cabFlute" shapeId="423" nodeId="804" materialIds="35" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            </TransformGroup>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="FW_Zugmaul" nodeId="904" translation="0.000000 0.825000 -1.765000">
+          <Shape name="Zugmaul_truckRahmenlack" shapeId="494" nodeId="905" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Zugmaul_steel" shapeId="495" nodeId="906" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Zugmaul_silver" shapeId="498" nodeId="907" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Zugmaul_rubber" shapeId="499" nodeId="908" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Zugmaul_red" shapeId="500" nodeId="909" materialIds="8" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <TransformGroup name="trailerAttacherJointBack" nodeId="2109" translation="0 0 0" rotation="0 90 0" />
+        </TransformGroup>
+        <TransformGroup name="FW_K80" nodeId="910" translation="0.000000 0.575000 -1.765000">
+          <Shape name="K80_truckRahmenlack" shapeId="496" nodeId="911" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="K80_steel" shapeId="497" nodeId="912" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="K80_silver" shapeId="501" nodeId="913" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <TransformGroup name="trailerAttacherJointBackLow" nodeId="2110" translation="0 0 0" rotation="0 90 0" />
+          <TransformGroup name="rearBarLeft" nodeId="2111" translation="0.200000 0.000000 0.035000" />
+          <TransformGroup name="rearBarRight" nodeId="2112" translation="-0.200000 0.000000 0.035000" />
+        </TransformGroup>
+        <TransformGroup name="rearRed" nodeId="2113" translation="0.316000 1.040000 -1.599000" />
+        <TransformGroup name="rearYellow" nodeId="2114" translation="0.216000 1.040000 -1.599000" />
+        <TransformGroup name="rearPower" nodeId="2115" translation="0.260000 0.934000 -1.599000" />
+        <TransformGroup name="rearIn1" nodeId="2116" translation="-0.214000 1.040000 -1.599000" />
+        <TransformGroup name="rearOut1" nodeId="2117" translation="-0.298000 1.040000 -1.599000" />
+        <TransformGroup name="rearIn2" nodeId="2118" translation="-0.214000 0.937000 -1.599000" />
+        <TransformGroup name="rearOut2" nodeId="2119" translation="-0.298000 0.937000 -1.599000" />
+        <TransformGroup name="FW_Zapfwelle" nodeId="914" translation="0.000000 1.010000 -1.490000">
+          <Shape name="Zapfwelle_truckRahmenlack" shapeId="502" nodeId="915" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Zapfwelle_steel" shapeId="503" nodeId="916" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Zapfwelle_black" shapeId="504" nodeId="917" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <TransformGroup name="FW_Zapfwellenschutz" nodeId="918">
+            <Shape name="Zapfwellenschutz_black" shapeId="505" nodeId="919" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            <Shape name="Zapfwellenschutz_ptoYellow" shapeId="506" nodeId="920" materialIds="76" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          </TransformGroup>
+          <TransformGroup name="ptoBack" nodeId="2120" translation="0.000000 0.000000 -0.115000" rotation="0 180 0" />
+        </TransformGroup>
+        <TransformGroup name="FW_Fahrerhaus" nodeId="580">
+          <Shape name="Fahrerhaus_cabPaint" shapeId="247" nodeId="581" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_cabFlute" shapeId="248" nodeId="582" materialIds="106" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_grey" shapeId="249" nodeId="583" materialIds="107" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_cabGasket" shapeId="252" nodeId="584" materialIds="101" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_cabGlass" shapeId="253" nodeId="585" materialIds="31" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Fahrerhaus_rubber" shapeId="254" nodeId="586" materialIds="108" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_sand" shapeId="255" nodeId="587" materialIds="13" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_oat" shapeId="256" nodeId="588" materialIds="12" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_cabDark" shapeId="257" nodeId="589" materialIds="104" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_boot" shapeId="258" nodeId="590" materialIds="109" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fahrerhaus_headliner" shapeId="259" nodeId="591" materialIds="14" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Rueckwand" nodeId="592">
+          <Shape name="Rueckwand_cabPaint" shapeId="250" nodeId="593" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Rueckwand_steel" shapeId="251" nodeId="594" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Radbogen" nodeId="595">
+          <Shape name="Radbogen_cabGasket" shapeId="260" nodeId="596" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Radbogen_rubber" shapeId="261" nodeId="597" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Radbogen_grey" shapeId="262" nodeId="598" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Radbogen_cabFlute" shapeId="263" nodeId="599" materialIds="35" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Radbogen_amber" shapeId="264" nodeId="600" materialIds="7" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Radlaeufe" nodeId="601">
+          <Shape name="Radlaeufe_cabGasket" shapeId="265" nodeId="602" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Radlaeufe_rubber" shapeId="266" nodeId="603" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Radlaeufe_steel" shapeId="267" nodeId="604" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Kuehler" nodeId="605">
+          <Shape name="Kuehler_cabGasket" shapeId="268" nodeId="606" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_cabDark" shapeId="269" nodeId="607" materialIds="36" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_cabFlute" shapeId="270" nodeId="608" materialIds="35" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_rubber" shapeId="271" nodeId="609" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_silver" shapeId="272" nodeId="610" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_black" shapeId="273" nodeId="611" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_steel" shapeId="274" nodeId="612" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_grey" shapeId="275" nodeId="613" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Kuehler_cabPaint" shapeId="276" nodeId="614" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Fronttritt" nodeId="615">
+          <Shape name="Fronttritt_cabPaint" shapeId="277" nodeId="616" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fronttritt_steel" shapeId="278" nodeId="617" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fronttritt_black" shapeId="279" nodeId="618" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Triquetta" nodeId="619">
+          <Shape name="Triquetta_steel" shapeId="280" nodeId="620" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Triquetta_silver" shapeId="281" nodeId="621" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Triquetta_grey" shapeId="282" nodeId="622" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Triquetta_black" shapeId="283" nodeId="623" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Windabweiser" nodeId="624">
+          <Shape name="Windabweiser_cabGasket" shapeId="284" nodeId="625" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Blendenhalter" nodeId="626">
+          <Shape name="Blendenhalter_black" shapeId="285" nodeId="627" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Blendenhalter_rubber" shapeId="286" nodeId="628" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Stossfaenger" nodeId="629">
+          <Shape name="Stossfaenger_cabGasket" shapeId="287" nodeId="630" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabDark" shapeId="288" nodeId="631" materialIds="36" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_steel" shapeId="289" nodeId="632" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_grey" shapeId="290" nodeId="633" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_white" shapeId="291" nodeId="634" materialIds="6" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_black" shapeId="292" nodeId="635" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_red" shapeId="293" nodeId="636" materialIds="8" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabHeadlightRim" shapeId="294" nodeId="637" materialIds="44" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabHeadlightGlass" shapeId="295" nodeId="638" materialIds="43" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabReflector" shapeId="296" nodeId="639" materialIds="37" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_opticShade" shapeId="297" nodeId="640" materialIds="20" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_opticBright" shapeId="298" nodeId="641" materialIds="21" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_silver" shapeId="299" nodeId="642" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_opticBulb" shapeId="300" nodeId="643" materialIds="22" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_opticChrome" shapeId="301" nodeId="644" materialIds="19" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabAmberCup" shapeId="302" nodeId="645" materialIds="40" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_amber" shapeId="303" nodeId="646" materialIds="7" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabAmberGlass" shapeId="304" nodeId="647" materialIds="39" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Stossfaenger_cabPrism" shapeId="305" nodeId="648" materialIds="38" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Stossfaenger_rubber" shapeId="306" nodeId="649" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Stossfaenger_opticGlass" shapeId="307" nodeId="650" materialIds="23" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Tueren" nodeId="651">
+          <Shape name="Tueren_grey" shapeId="308" nodeId="652" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Tueren_cabPaint" shapeId="309" nodeId="653" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Tuergriffe" nodeId="654">
+          <Shape name="Tuergriffe_cabGasket" shapeId="310" nodeId="655" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Tuergriffe_silver" shapeId="311" nodeId="656" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Tuergriffe_steel" shapeId="312" nodeId="657" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Spiegel" nodeId="658">
+          <Shape name="Spiegel_cabGasket" shapeId="313" nodeId="659" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Spiegel_black" shapeId="314" nodeId="660" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Spiegel_rubber" shapeId="317" nodeId="661" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Sonnenblende" nodeId="668">
+          <Shape name="Sonnenblende_cabShade" shapeId="319" nodeId="669" materialIds="32" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_cabFlute" shapeId="320" nodeId="670" materialIds="35" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_grey" shapeId="321" nodeId="671" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_black" shapeId="322" nodeId="672" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_steel" shapeId="323" nodeId="673" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_opticChrome" shapeId="324" nodeId="674" materialIds="19" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_amber" shapeId="325" nodeId="675" materialIds="7" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Sonnenblende_cabPrism" shapeId="326" nodeId="676" materialIds="38" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Sonnenblende_cabAmberGlass" shapeId="327" nodeId="677" materialIds="39" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Typ1860" nodeId="682">
+          <Shape name="Typ1860_typeBlack" shapeId="330" nodeId="683" materialIds="52" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Typ1870" nodeId="684" visibility="false">
+          <Shape name="Typ1870_typeBlack" shapeId="331" nodeId="685" materialIds="52" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Typ1880" nodeId="686" visibility="false">
+          <Shape name="Typ1880_typeBlack" shapeId="332" nodeId="687" materialIds="52" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Fussraum" nodeId="688">
+          <Shape name="Fussraum_boot" shapeId="333" nodeId="689" materialIds="109" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fussraum_black" shapeId="334" nodeId="690" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fussraum_rubber" shapeId="335" nodeId="691" materialIds="108" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fussraum_wovenBrown" shapeId="336" nodeId="692" materialIds="15" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fussraum_silver" shapeId="337" nodeId="693" materialIds="102" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fussraum_enamel" shapeId="338" nodeId="694" materialIds="17" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Fussraum_steel" shapeId="339" nodeId="695" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Schlafkabine" nodeId="696">
+          <Shape name="Schlafkabine_sand" shapeId="340" nodeId="697" materialIds="13" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_oat" shapeId="341" nodeId="698" materialIds="12" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_piping" shapeId="342" nodeId="699" materialIds="18" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_welt" shapeId="343" nodeId="700" materialIds="11" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_saddle" shapeId="344" nodeId="701" materialIds="10" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_cabCloth" shapeId="345" nodeId="702" materialIds="34" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_black" shapeId="346" nodeId="703" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_steel" shapeId="347" nodeId="704" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_headliner" shapeId="348" nodeId="705" materialIds="14" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_rubber" shapeId="349" nodeId="706" materialIds="108" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Schlafkabine_boot" shapeId="350" nodeId="707" materialIds="109" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Polster" nodeId="708">
+          <Shape name="Polster_boot" shapeId="351" nodeId="709" materialIds="109" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Polster_rubber" shapeId="352" nodeId="710" materialIds="108" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Polster_steel" shapeId="353" nodeId="711" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Polster_saddle" shapeId="354" nodeId="712" materialIds="10" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Polster_welt" shapeId="355" nodeId="713" materialIds="11" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Polster_cabCloth" shapeId="356" nodeId="714" materialIds="34" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Polster_black" shapeId="357" nodeId="715" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Lenksaeule" nodeId="716">
+          <Shape name="Lenksaeule_boot" shapeId="358" nodeId="717" materialIds="109" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Lenksaeule_black" shapeId="359" nodeId="718" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Lenksaeule_rubber" shapeId="360" nodeId="719" materialIds="108" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Lenksaeule_steel" shapeId="361" nodeId="720" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Lenksaeule_enamel" shapeId="362" nodeId="721" materialIds="17" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Armaturen" nodeId="727">
+          <Shape name="Armaturen_dashPad" shapeId="367" nodeId="728" materialIds="53" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_black" shapeId="368" nodeId="729" materialIds="105" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashRim" shapeId="369" nodeId="730" materialIds="54" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashSwitch" shapeId="370" nodeId="731" materialIds="62" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_steel" shapeId="371" nodeId="732" materialIds="103" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashFace" shapeId="372" nodeId="733" materialIds="55" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashGlass" shapeId="373" nodeId="734" materialIds="58" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Armaturen_dashScale" shapeId="374" nodeId="735" materialIds="63" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashGreen" shapeId="375" nodeId="736" materialIds="59" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashAmber" shapeId="376" nodeId="737" materialIds="61" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_red" shapeId="377" nodeId="738" materialIds="110" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashWine" shapeId="378" nodeId="739" materialIds="60" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Armaturen_dashIvory" shapeId="397" nodeId="740" materialIds="56" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrollePark" nodeId="741">
+          <Shape name="KontrollePark_lensRed" shapeId="379" nodeId="742" materialIds="65" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrollePark_dashGlyph" shapeId="380" nodeId="743" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleLuft" nodeId="744">
+          <Shape name="KontrolleLuft_lensAmber" shapeId="381" nodeId="745" materialIds="68" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleLuft_dashGlyph" shapeId="382" nodeId="746" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleBatterie" nodeId="747">
+          <Shape name="KontrolleBatterie_lensRed" shapeId="383" nodeId="748" materialIds="65" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleBatterie_dashGlyph" shapeId="384" nodeId="749" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleLinks" nodeId="750">
+          <Shape name="KontrolleLinks_lensGreen" shapeId="385" nodeId="751" materialIds="66" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleLinks_dashGlyph" shapeId="386" nodeId="752" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleFern" nodeId="753">
+          <Shape name="KontrolleFern_lensBlue" shapeId="387" nodeId="754" materialIds="67" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleFern_dashGlyph" shapeId="388" nodeId="755" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleRechts" nodeId="756">
+          <Shape name="KontrolleRechts_lensGreen" shapeId="389" nodeId="757" materialIds="66" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleRechts_dashGlyph" shapeId="390" nodeId="758" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleWasser" nodeId="759">
+          <Shape name="KontrolleWasser_lensRed" shapeId="391" nodeId="760" materialIds="65" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleWasser_dashGlyph" shapeId="392" nodeId="761" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleOel" nodeId="762">
+          <Shape name="KontrolleOel_lensRed" shapeId="393" nodeId="763" materialIds="65" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleOel_dashGlyph" shapeId="394" nodeId="764" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_KontrolleWarn" nodeId="765">
+          <Shape name="KontrolleWarn_lensAmber" shapeId="395" nodeId="766" materialIds="68" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="KontrolleWarn_dashGlyph" shapeId="396" nodeId="767" materialIds="64" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_ZeigerSpeed" nodeId="768" translation="0.77200000 1.98960119 4.08974165" rotation="-29 180 0">
+          <Shape name="ZeigerSpeed" shapeId="398" nodeId="769" materialIds="57" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" rotation="0 0 125">
+            <Shape name="LichtZeigerSpeed" shapeId="398" nodeId="2097" materialIds="99" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" translation="0 0 .00016" visibility="false" />
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="FW_ZeigerRPM" nodeId="770" translation="0.63100000 2.01321592 4.10283151" rotation="-29 180 0">
+          <Shape name="ZeigerRPM" shapeId="399" nodeId="771" materialIds="57" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" rotation="0 0 125">
+            <Shape name="LichtZeigerRPM" shapeId="399" nodeId="2098" materialIds="99" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" translation="0 0 .00016" visibility="false" />
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="FW_ZeigerLuft" nodeId="772" translation="0.49000000 2.01583978 4.10428594" rotation="-29 180 0">
+          <Shape name="ZeigerLuft" shapeId="400" nodeId="773" materialIds="57" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" rotation="0 0 46">
+            <Shape name="LichtZeigerLuft" shapeId="400" nodeId="2099" materialIds="99" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" translation="0 0 .00016" visibility="false" />
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="FW_ZeigerWasser" nodeId="774" translation="0.46000000 1.98960119 4.08974165" rotation="-29 180 0">
+          <Shape name="ZeigerWasser" shapeId="401" nodeId="775" materialIds="57" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" rotation="0 0 46">
+            <Shape name="LichtZeigerWasser" shapeId="401" nodeId="2100" materialIds="99" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" translation="0 0 .00016" visibility="false" />
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="FW_ZeigerOel" nodeId="776" translation="0.49000000 1.96336260 4.07519737" rotation="-29 180 0">
+          <Shape name="ZeigerOel" shapeId="402" nodeId="777" materialIds="57" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" rotation="0 0 46">
+            <Shape name="LichtZeigerOel" shapeId="402" nodeId="2101" materialIds="99" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" translation="0 0 .00016" visibility="false" />
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="FW_ZeigerDiesel" nodeId="778" translation="0.52000000 1.98960119 4.08974165" rotation="-29 180 0">
+          <Shape name="ZeigerDiesel" shapeId="403" nodeId="779" materialIds="57" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" rotation="0 0 46">
+            <Shape name="LichtZeigerDiesel" shapeId="403" nodeId="2102" materialIds="99" clipDistance="18" collision="false" castsShadows="false" receiveShadows="false" translation="0 0 .00016" visibility="false" />
+          </Shape>
+        </TransformGroup>
+        <TransformGroup name="FW_Dachluke" nodeId="780">
+          <Shape name="Dachluke_cabPaint" shapeId="404" nodeId="781" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Dachluke_cabGasket" shapeId="405" nodeId="782" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Dachluke_steel" shapeId="406" nodeId="783" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Dachluke_silver" shapeId="407" nodeId="784" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Funkantenne" nodeId="785">
+          <Shape name="Funkantenne_cabGasket" shapeId="408" nodeId="786" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Funkantenne_black" shapeId="409" nodeId="787" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Funkantenne_steel" shapeId="410" nodeId="788" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Funkantenne_rubber" shapeId="411" nodeId="789" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Funkantenne_silver" shapeId="412" nodeId="790" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Funkantenne_boot" shapeId="413" nodeId="791" materialIds="16" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Scheibenwischer" nodeId="792">
+          <Shape name="Scheibenwischer_black" shapeId="414" nodeId="793" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Scheibenwischer_grey" shapeId="415" nodeId="794" materialIds="9" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Leitungstraeger" nodeId="805">
+          <Shape name="Leitungstraeger_cabFlute" shapeId="424" nodeId="806" materialIds="35" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Leitungstraeger_steel" shapeId="425" nodeId="807" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Leitungstraeger_cabGasket" shapeId="426" nodeId="808" materialIds="30" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Leitungstraeger_silver" shapeId="427" nodeId="809" materialIds="5" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Leitungstraeger_cabDark" shapeId="428" nodeId="810" materialIds="36" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Leitungstraeger_airRed" shapeId="435" nodeId="811" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Leitungstraeger_airYellow" shapeId="440" nodeId="812" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_TankLinks" nodeId="871">
+          <Shape name="TankLinks_tankAlloy" shapeId="465" nodeId="872" materialIds="45" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankLinks_tankWeld" shapeId="466" nodeId="873" materialIds="46" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankLinks_tankRubber" shapeId="467" nodeId="874" materialIds="47" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankLinks_tankBand" shapeId="468" nodeId="875" materialIds="48" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankLinks_tankSteel" shapeId="469" nodeId="876" materialIds="49" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankLinks_tankCap" shapeId="470" nodeId="877" materialIds="50" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankLinks_tankAmber" shapeId="471" nodeId="878" materialIds="51" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_TankRechts" nodeId="879">
+          <Shape name="TankRechts_tankAlloy" shapeId="472" nodeId="880" materialIds="45" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankRechts_tankWeld" shapeId="473" nodeId="881" materialIds="46" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankRechts_tankRubber" shapeId="474" nodeId="882" materialIds="47" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankRechts_tankBand" shapeId="475" nodeId="883" materialIds="48" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankRechts_tankSteel" shapeId="476" nodeId="884" materialIds="49" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankRechts_tankCap" shapeId="477" nodeId="885" materialIds="50" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TankRechts_tankAmber" shapeId="478" nodeId="886" materialIds="51" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Heckleuchten" nodeId="887">
+          <Shape name="Heckleuchten_black" shapeId="479" nodeId="888" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_steel" shapeId="480" nodeId="889" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_cabDark" shapeId="481" nodeId="890" materialIds="36" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_rearWine" shapeId="482" nodeId="891" materialIds="74" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_rubyShade" shapeId="483" nodeId="892" materialIds="24" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_rubyGlass" shapeId="484" nodeId="893" materialIds="25" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Heckleuchten_rearOchre" shapeId="485" nodeId="894" materialIds="75" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_cabAmberCup" shapeId="486" nodeId="895" materialIds="40" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_amberGlass" shapeId="487" nodeId="896" materialIds="26" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="Heckleuchten_opticChrome" shapeId="488" nodeId="897" materialIds="19" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Heckleuchten_opticGlass" shapeId="489" nodeId="898" materialIds="23" clipDistance="300" collision="false" castsShadows="false" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Hecktraeger" nodeId="899">
+          <Shape name="Hecktraeger_truckRahmenlack" shapeId="490" nodeId="900" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hecktraeger_steel" shapeId="491" nodeId="901" materialIds="4" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hecktraeger_black" shapeId="492" nodeId="902" materialIds="2" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hecktraeger_rubber" shapeId="493" nodeId="903" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+        <TransformGroup name="FW_Endrohr" nodeId="921">
+          <Shape name="Endrohr_exhaustSteel" shapeId="507" nodeId="922" materialIds="77" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Endrohr_exhaustEdge" shapeId="508" nodeId="923" materialIds="79" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Endrohr_exhaustSoot" shapeId="509" nodeId="924" materialIds="80" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Endrohr_exhaustSatin" shapeId="510" nodeId="925" materialIds="78" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <TransformGroup name="smokeSide" nodeId="2121" translation="-1.295560 0.251643 1.799000" rotation="0.000000 0.000000 111.000000" />
+        </TransformGroup>
+        <TransformGroup name="FW_Hochrohr" nodeId="926" visibility="false">
+          <Shape name="Hochrohr_exhaustSteel" shapeId="511" nodeId="927" materialIds="77" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hochrohr_exhaustSatin" shapeId="512" nodeId="928" materialIds="78" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hochrohr_exhaustEdge" shapeId="513" nodeId="929" materialIds="79" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hochrohr_exhaustSoot" shapeId="514" nodeId="930" materialIds="80" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Hochrohr_truckRahmenlack" shapeId="515" nodeId="931" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <TransformGroup name="FW_Auspuffklappe" nodeId="932" translation="-0.869000 3.413000 2.003000">
+            <Shape name="Auspuffklappe_exhaustSatin" shapeId="516" nodeId="933" materialIds="78" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+            <Shape name="Auspuffklappe_exhaustSteel" shapeId="517" nodeId="934" materialIds="77" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          </TransformGroup>
+          <TransformGroup name="smokeTop" nodeId="2122" translation="-0.955000 3.405000 2.003000" rotation="0.000000 0.000000 0.000000" />
+        </TransformGroup>
+        <TransformGroup name="FW_Luftfilter" nodeId="935" visibility="false">
+          <Shape name="Luftfilter_airCleaner" shapeId="518" nodeId="936" materialIds="81" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Luftfilter_rubber" shapeId="519" nodeId="937" materialIds="3" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Luftfilter_tankBand" shapeId="520" nodeId="938" materialIds="48" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Luftfilter_tankSteel" shapeId="521" nodeId="939" materialIds="49" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Luftfilter_exhaustEdge" shapeId="522" nodeId="940" materialIds="79" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Luftfilter_truckRahmenlack" shapeId="523" nodeId="941" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="Luftfilter_exhaustSoot" shapeId="524" nodeId="942" materialIds="80" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="trailerAttacherJointSemi" translation="0 1.508 -0.278" rotation="0 90 0" nodeId="2014" />
+      <TransformGroup name="electric01" translation="0.076000 2.456394 2.046000" rotation="0 0 0" nodeId="2015">
+              </TransformGroup>
+      <TransformGroup name="electric02" translation="-0.076000 2.456394 2.046000" nodeId="2016" rotation="0 0 0">
+              </TransformGroup>
+      <TransformGroup name="airRed" translation="-0.220000 2.478394 2.036000" rotation="36.184689 0 0.000003" nodeId="2017">
+              </TransformGroup>
+      <TransformGroup name="airYellow" translation="0.220000 2.478394 2.036000" rotation="36.184689 0 0.000003" nodeId="2018">
+              </TransformGroup>
+      <TransformGroup name="airRed_coil" nodeId="2019" visibility="false">
+        <Shape name="airRed_coil_00" shapeId="445" nodeId="832" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_01" shapeId="446" nodeId="834" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_02" shapeId="447" nodeId="836" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_03" shapeId="448" nodeId="838" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_04" shapeId="449" nodeId="840" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_05" shapeId="450" nodeId="842" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_06" shapeId="451" nodeId="844" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_07" shapeId="452" nodeId="846" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_08" shapeId="453" nodeId="848" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airRed_coil_09" shapeId="454" nodeId="850" materialIds="70" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+      </TransformGroup>
+      <TransformGroup name="airYellow_coil" nodeId="2020" visibility="false">
+        <Shape name="airYellow_coil_00" shapeId="455" nodeId="852" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_01" shapeId="456" nodeId="854" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_02" shapeId="457" nodeId="856" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_03" shapeId="458" nodeId="858" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_04" shapeId="459" nodeId="860" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_05" shapeId="460" nodeId="862" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_06" shapeId="461" nodeId="864" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_07" shapeId="462" nodeId="866" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_08" shapeId="463" nodeId="868" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="airYellow_coil_09" shapeId="464" nodeId="870" materialIds="69" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+      </TransformGroup>
+      <TransformGroup name="exitPoint" translation="1.775904 0 3.618621" nodeId="2021" />
+      <TransformGroup name="outdoorCameraTarget" translation="0 1.93 1.44" rotation="-24 180 0" nodeId="2022">
+        <Camera name="outdoorCamera" translation="0 0 11" fov="54.4322" nearClip="0.3" farClip="5000" nodeId="2023" />
+      </TransformGroup>
+      <TransformGroup name="cameraRaycastNode1" translation="0 3.265 4.12" nodeId="2024" />
+      <TransformGroup name="cameraRaycastNode2" translation="0 3.325 2.45" nodeId="2025" />
+      <TransformGroup name="cameraRaycastNode3" translation="0 1.28 -1.4" nodeId="2026" />
+      <Camera name="indoorCamera" translation="0.631000 2.868394 3.398000" rotation="-17 180 0" fov="70" nearClip="0.045" farClip="5000" nodeId="2027" />
+      <TransformGroup name="playerSkin" translation="0.631000 2.091394 3.297000" rotation="5 0 0" nodeId="2028" />
+      <TransformGroup name="playerLeftFootTarget" translation="0.755000 1.769394 3.739000" rotation="0 10 0" nodeId="2029" />
+      <TransformGroup name="playerRightFootTarget" translation="0.510000 1.769394 3.749000" rotation="0 -10 0" nodeId="2030" />
+      <TransformGroup name="licensePlateFront" translation="0 .9795 4.61" rotation="0 0 0" nodeId="2034" />
+      <TransformGroup name="licensePlateBack" translation=".925 .909 -1.5" rotation="0 180 0" nodeId="2035" />
+      <TransformGroup name="lamps" nodeId="2036">
+        <Light name="frontLightLow" translation="0 1.043 4.60" rotation="165 0 -180" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="20" coneAngle="80" dropOff="3" clipDistance="75" nodeId="2037" />
+        <Light name="highBeamLow" translation="0 1.043 4.60" rotation="175 0 180" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="30" coneAngle="70" dropOff="2" clipDistance="75" nodeId="2038" />
+        <Light name="frontLightHigh" translation=".796 1.043 4.60" rotation="165 0 180" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="70" dropOff="3" clipDistance="75" nodeId="2039">
+          <Light name="frontLightHigh1" translation="1.592 0 0" rotation="0 0 0" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="25" coneAngle="70" dropOff="3" clipDistance="75" nodeId="2040" />
+        </Light>
+        <Light name="highBeamHigh" translation=".796 1.043 4.60" rotation="175 0 180" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="60" coneAngle="30" dropOff="2.5" clipDistance="75" nodeId="2041">
+          <Light name="highBeamHigh1" translation="1.592 0 0" type="spot" color="0.85 0.85 1" emitDiffuse="true" emitSpecular="true" range="60" coneAngle="30" dropOff="2.5" clipDistance="75" nodeId="2042" rotation="0 0 0" />
+        </Light>
+        <Light name="turnLightLeftFront" translation=".964 1.043 4.60" rotation="-156 16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2043" />
+        <Light name="turnLightLeftFrontLow" translation=".964 1.043 4.60" rotation="-156 16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2044" />
+        <Light name="turnLightRightFront" translation="-.964 1.043 4.60" rotation="-156 -16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2045" />
+        <Light name="turnLightRightFrontLow" translation="-.964 1.043 4.60" rotation="-156 -16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2046" />
+        <Light name="backLightsHigh" translation="0.925 1.047394 -1.52" rotation="-15 0 0" type="spot" color="0.5 0 0" emitDiffuse="true" emitSpecular="true" range="2.5" coneAngle="130" dropOff="2" clipDistance="75" nodeId="2047">
+          <Light name="backLightsHigh1" translation="-1.85 0 0" type="spot" color="0.5 0 0" emitDiffuse="true" emitSpecular="true" range="2.5" coneAngle="130" dropOff="2" clipDistance="75" nodeId="2048" />
+        </Light>
+        <Light name="licensePlateLightHigh" translation="1.033 .972 -1.518" rotation="-70 0 0" type="spot" color="1 1 1" emitDiffuse="true" emitSpecular="true" range="0.5" coneAngle="120" dropOff="2" clipDistance="75" nodeId="2049">
+          <Light name="licensePlateLightHigh1" translation="-0.215455 0 0" type="spot" color="1 1 1" emitDiffuse="true" emitSpecular="true" range="0.5" coneAngle="120" dropOff="2" clipDistance="75" nodeId="2050" />
+        </Light>
+        <Light name="turnLightLeftBack" translation="1.0330000000000001 1.047394 -1.52" rotation="-24 -16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2051" />
+        <Light name="turnLightLeftBackLow" translation="1.0330000000000001 1.047394 -1.52" rotation="-24 -16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2052" />
+        <Light name="turnLightRightBack" translation="-1.0330000000000001 1.047394 -1.52" rotation="-24 16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2053" />
+        <Light name="turnLightRightBackLow" translation="-1.0330000000000001 1.047394 -1.52" rotation="-24 16 0" type="spot" color="1 0.29 0.012" emitDiffuse="true" emitSpecular="true" range="5.5" coneAngle="125" dropOff="2" clipDistance="75" nodeId="2054" />
+        <Light name="reverseLightHigh" translation="0.641 1.047394 -1.49" rotation="-15 0 0" type="spot" color="0.9 0.9 1" emitDiffuse="true" emitSpecular="true" range="2.5" coneAngle="130" dropOff="3" clipDistance="75" nodeId="2055">
+          <Light name="reverseLightHigh1" translation="-1.282 0 0" type="spot" color="0.9 0.9 1" emitDiffuse="true" emitSpecular="true" range="2.5" coneAngle="130" dropOff="3" clipDistance="75" nodeId="2056" />
+        </Light>
+        <Light name="brakeHigh" translation="0.8170000000000001 1.047394 -1.52" rotation="-15 0 0" type="spot" color="1 0.02 0.01" emitDiffuse="true" emitSpecular="true" range="2.5" coneAngle="130" dropOff="2" clipDistance="75" nodeId="2057">
+          <Light name="brakeHigh1" translation="-1.6340000000000001 0 0" type="spot" color="1 0.02 0.01" emitDiffuse="true" emitSpecular="true" range="2.5" coneAngle="130" dropOff="2" clipDistance="75" nodeId="2058" />
+        </Light>
+        <TransformGroup name="beacon09Left" nodeId="2059" translation="0.59 3.478 3.59" />
+        <TransformGroup name="beacon09Right" nodeId="2060" translation="-0.59 3.478 3.59" />
+        <TransformGroup name="beacon10Left" nodeId="2061" translation="0.59 3.478 3.59" />
+        <TransformGroup name="beacon10Right" nodeId="2062" translation="-0.59 3.478 3.59" />
+        <TransformGroup name="beacon02Left" nodeId="2063" translation="0.59 3.478 3.59" />
+        <TransformGroup name="beacon02Right" nodeId="2064" translation="-0.59 3.478 3.59" />
+      </TransformGroup>
+      <TransformGroup name="FW_kardanShaftPart_fh16" nodeId="960" translation="0.003462 0.948525 1.684683" rotation="-69.804733 -86.077606 69.848228">
+        <Shape name="kardanShaftPart_fh16" shapeId="531" nodeId="961" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+      </TransformGroup>
+      <TransformGroup name="FW_kardanShaft4x2_fh16" nodeId="962" translation="-0.045238 0.866809 -0.105588" rotation="-60.251492 -86.94339 60.286621">
+        <Shape name="kardanShaft4x2_fh16" shapeId="537" nodeId="963" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+      </TransformGroup>
+      <TransformGroup name="FW_kardanShaft4x2" nodeId="964" translation="-0.048639 0.858239 -0.332795" rotation="0 -90 0">
+        <Shape name="kardanShaft4x2" shapeId="538" nodeId="965" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+      </TransformGroup>
+    </Shape>
+    <Shape name="fh16_axle_component2" translation="0 0.827918 3.066002" shapeId="246" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1" clipDistance="300" nodeId="579">
+      <TransformGroup name="FW_Axle" nodeId="945">
+        <Shape name="Axle_truckGummi" shapeId="526" nodeId="946" materialIds="83" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+        <Shape name="Axle_truckRahmenlack" shapeId="527" nodeId="947" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+      </TransformGroup>
+      <TransformGroup name="wheelFrontLeftReprPhysRot" translation="0.8865 -0.025918 -0.006502" rotation="-4.473336 -0.04 5.82" nodeId="2005">
+        <TransformGroup name="wheelFrontLeftReprPhys" nodeId="2006">
+          <TransformGroup name="wheelFrontLeftRot" translation="0.174739 0.007701 0.007" rotation="4.44634 0.49283 -5.799305" nodeId="2007">
+            <TransformGroup name="wheelFrontLeft" nodeId="2008">
+              </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="FW_HubLeft" nodeId="943">
+            <Shape name="HubLeft_truckRahmenlack" shapeId="525" nodeId="944" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="wheelFrontRightReprPhysRot" translation="-0.8865 -0.025918 -0.006502" rotation="-4.473178 0.04 -5.82" nodeId="2009">
+        <TransformGroup name="wheelFrontRightReprPhys" nodeId="2010">
+          <TransformGroup name="wheelFrontRightRot" translation="-0.174739 0.007701 0.007" rotation="4.446182 -0.492814 5.799307" nodeId="2011">
+            <TransformGroup name="wheelFrontRight" nodeId="2012">
+              </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="FW_HubRight" nodeId="948">
+            <Shape name="HubRight_truckRahmenlack" shapeId="528" nodeId="949" materialIds="82" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+    </Shape>
+  </Scene>
+</i3D>

@@ -1,0 +1,297 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sounds>
+  <!-- Cummins 855 · Kriechbaum MegaPack 5.0 -->
+  <motorized>
+    <sounds>
+      <motorStart file="sounds/cummins855_start.ogg" linkNodeOffset="0 1.55 3.40" innerRadius="7" outerRadius="60" loops="1">
+        <volume indoor="1.80856" outdoor="1.95611" />
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motorStart>
+      <motorStop file="sounds/cummins855_stop.ogg" linkNodeOffset="0 1.55 3.40" innerRadius="7" outerRadius="60" loops="1">
+        <volume indoor="1.80856" outdoor="1.95611" />
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motorStop>
+      <motor template="engineLarge" file="sounds/cummins855_idle.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="550" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="630" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="720" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="810" modifiedValue="0" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="550" modifiedValue="0.87302" />
+          <modifier type="MOTOR_RPM_REAL" value="630" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="810" modifiedValue="1.28571" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_pull.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="630" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="720" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="810" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="858" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="906" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="630" modifiedValue="0.77778" />
+          <modifier type="MOTOR_RPM_REAL" value="810" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="906" modifiedValue="1.11852" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_low.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="810" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="858" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="906" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="979" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1052" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="810" modifiedValue="0.89404" />
+          <modifier type="MOTOR_RPM_REAL" value="906" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="1052" modifiedValue="1.16115" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_drive.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="906" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="979" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1052" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="1195" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1339" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="906" modifiedValue="0.86122" />
+          <modifier type="MOTOR_RPM_REAL" value="1052" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="1339" modifiedValue="1.27281" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_cruise.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="1052" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="1195" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1339" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="1420" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1502" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="1052" modifiedValue="0.78566" />
+          <modifier type="MOTOR_RPM_REAL" value="1339" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="1502" modifiedValue="1.12173" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_power.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="1339" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="1420" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1502" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="1608" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1714" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="1339" modifiedValue="0.89148" />
+          <modifier type="MOTOR_RPM_REAL" value="1502" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="1714" modifiedValue="1.14115" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_climb.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="1502" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="1608" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1714" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="1831" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1948" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="1502" modifiedValue="0.87631" />
+          <modifier type="MOTOR_RPM_REAL" value="1714" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="1948" modifiedValue="1.13652" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_high.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="1714" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="1831" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="1948" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="2008" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="2068" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="1714" modifiedValue="0.87988" />
+          <modifier type="MOTOR_RPM_REAL" value="1948" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="2068" modifiedValue="1.0616" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_top.ogg" linkNodeOffset="0 1.55 3.40" loops="0" innerRadius="7">
+        <volume indoor="1.88391" outdoor="2.04502">
+          <modifier type="MOTOR_RPM_REAL" value="1948" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="2008" modifiedValue="0.7071" />
+          <modifier type="MOTOR_RPM_REAL" value="2068" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="2200" modifiedValue="1" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.65" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.8" />
+          <modifier type="MOTOR_LOAD" value="0.4" modifiedValue="0.96" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1.04" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="1948" modifiedValue="0.94197" />
+          <modifier type="MOTOR_RPM_REAL" value="2068" modifiedValue="1.0" />
+          <modifier type="MOTOR_RPM_REAL" value="2200" modifiedValue="1.06383" />
+        </pitch>
+        <lowpassGain indoor="0.82" outdoor="1" />
+      </motor>
+      <motor template="engineLarge" file="sounds/cummins855_turbo.ogg" linkNodeOffset="0 1.65 3.32" loops="0" innerRadius="7">
+        <volume indoor="1.98439" outdoor="1.77828">
+          <modifier type="MOTOR_RPM_REAL" value="550" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="700" modifiedValue="0" />
+          <modifier type="MOTOR_RPM_REAL" value="1050" modifiedValue="0.025" />
+          <modifier type="MOTOR_RPM_REAL" value="1250" modifiedValue="0.19" />
+          <modifier type="MOTOR_RPM_REAL" value="1450" modifiedValue="0.46" />
+          <modifier type="MOTOR_RPM_REAL" value="1650" modifiedValue="0.765" />
+          <modifier type="MOTOR_RPM_REAL" value="1750" modifiedValue="0.937" />
+          <modifier type="MOTOR_RPM_REAL" value="2000" modifiedValue="1" />
+          <modifier type="MOTOR_RPM_REAL" value="2200" modifiedValue="1" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0" />
+          <modifier type="MOTOR_LOAD" value="0.2" modifiedValue="0.08" />
+          <modifier type="MOTOR_LOAD" value="0.45" modifiedValue="0.285" />
+          <modifier type="MOTOR_LOAD" value="0.8" modifiedValue="0.7" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1" />
+        </volume>
+        <pitch indoor="1" outdoor="1">
+          <modifier type="MOTOR_RPM_REAL" value="550" modifiedValue="0.61" />
+          <modifier type="MOTOR_RPM_REAL" value="700" modifiedValue="0.61" />
+          <modifier type="MOTOR_RPM_REAL" value="1050" modifiedValue="0.67" />
+          <modifier type="MOTOR_RPM_REAL" value="1750" modifiedValue="1.1764" />
+          <modifier type="MOTOR_RPM_REAL" value="2000" modifiedValue="1.2" />
+          <modifier type="MOTOR_RPM_REAL" value="2200" modifiedValue="1.2" />
+          <modifier type="MOTOR_LOAD" value="-1" modifiedValue="0.51" />
+          <modifier type="MOTOR_LOAD" value="0" modifiedValue="0.51" />
+          <modifier type="MOTOR_LOAD" value="0.45" modifiedValue="0.73" />
+          <modifier type="MOTOR_LOAD" value="0.8" modifiedValue="0.9" />
+          <modifier type="MOTOR_LOAD" value="1" modifiedValue="1" />
+        </pitch>
+        <lowpassGain indoor="0.93" outdoor="1" />
+      </motor>
+      <motor template="transmissionTruck_01" volumeScale="1" pitchScale="0.6" linkNode="wheelBack01Left" isLocalSound="true" />
+      <motor template="transmissionTruck_01" volumeScale="1" pitchScale="0.8" linkNode="wheelBack01Right" />
+      <motor template="fanModern_01" pitchScale="0.75" linkNodeOffset="0 1.5 4.5">
+        <volume indoor="0.8" outdoor="1.5" />
+      </motor>
+      <motor template="cabinTruck_01" linkNodeOffset="0.7 3 3.2" />
+      <motor template="indoorCabinRumble" volumeScale="8" pitchScale="1.1" linkNodeOffset="0.8 3 3.2" />
+      <motor template="indoorCabinRumble" volumeScale="6" pitchScale="0.9" linkNodeOffset="-0.7 3 3.2" />
+      <compressedAir template="compressedAir" volumeScale="1.9" />
+      <airCompressorRun template="brakeCompressorMedium" linkNodeOffset="0 1.7 1.7" volumeScale="3" />
+      <airCompressorStop template="compressedAir" volumeScale="1.9" />
+      <airRelease template="truckBrakeRegulatorValve" />
+      <reverseDrive template="reverseBeep02" volumeScale="1.0" />
+      <gearEngaged template="gearEngaged" innerRadius="4" outerRadius="18" linkNodeOffset="0 1.55 3.40">
+        <volume indoor="0.55" outdoor="0.48" />
+      </gearEngaged>
+      <gearDisengaged template="gearDisengaged" innerRadius="4" outerRadius="18" linkNodeOffset="0 1.55 3.40">
+        <volume indoor="0.55" outdoor="0.48" />
+      </gearDisengaged>
+    </sounds>
+  </motorized>
+  <lights>
+    <sounds>
+      <toggleLights template="switch01" />
+      <turnLight template="switchTurnlight" volumeScale="2" />
+    </sounds>
+  </lights>
+  <attacherJoints>
+    <attacherJointConfigurations>
+      <attacherJointConfiguration>
+        <attacherJoint>
+          <attachSound template="truckAttach" linkNode="0&gt;" />
+          <detachSound template="truckDetach" linkNode="0&gt;" />
+        </attacherJoint>
+      </attacherJointConfiguration>
+    </attacherJointConfigurations>
+    <sounds>
+      <attach template="attach01" />
+      <hydraulic template="hydraulicClose02" />
+    </sounds>
+  </attacherJoints>
+  <enterable>
+    <sounds>
+      <rain template="rainInVehicle" linkNodeOffset="0.7 3 3.2">
+        <loopSynthesisRpm>
+          <modifier type="SPEED" value="0.0" modifiedValue="0.0" />
+          <modifier type="SPEED" value="42.0" modifiedValue="1" />
+        </loopSynthesisRpm>
+        <volume>
+          <modifier type="SPEED" value="0" modifiedValue="1" />
+          <modifier type="SPEED" value="25" modifiedValue="1" />
+          <modifier type="SPEED" value="42" modifiedValue="1.2" />
+        </volume>
+        <pitch>
+          <modifier type="SPEED" value="0" modifiedValue="1" />
+          <modifier type="SPEED" value="25" modifiedValue="1" />
+          <modifier type="SPEED" value="42" modifiedValue="1.0" />
+        </pitch>
+      </rain>
+      <hail template="hailInVehicle" linkNodeOffset="0.7 3 3.2" volumeScale="1.5">
+        <loopSynthesisRpm>
+          <modifier type="SPEED" value="0.0" modifiedValue="0.0" />
+          <modifier type="SPEED" value="60.0" modifiedValue="1" />
+        </loopSynthesisRpm>
+        <volume>
+          <modifier type="SPEED" value="0" modifiedValue="1" />
+          <modifier type="SPEED" value="25" modifiedValue="1" />
+          <modifier type="SPEED" value="60" modifiedValue="1.2" />
+        </volume>
+        <pitch>
+          <modifier type="SPEED" value="0" modifiedValue="1" />
+          <modifier type="SPEED" value="25" modifiedValue="1" />
+          <modifier type="SPEED" value="60" modifiedValue="1.0" />
+        </pitch>
+      </hail>
+    </sounds>
+  </enterable>
+  <drivable>
+    <sounds>
+      <waterSplash template="waterSplash01" />
+    </sounds>
+  </drivable>
+  <honk>
+    <sound template="hornVolvoTruck" volumeScale="1.4" linkNodeOffset="0.7 1.8 3.5" />
+  </honk>
+</sounds>
