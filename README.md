@@ -94,6 +94,14 @@ Fahrzeugaufbau, Innenraum, Ausstattung, Skripte und Abstimmung von **R3D**. Basi
 
 Kostenloser, inoffizieller Mod für Farming Simulator 25 von R3D. GIANTS Software ist für diesen Mod weder verantwortlich noch dessen Herausgeber. Rechte an fremden Inhalten verbleiben bei den jeweiligen Rechteinhabern. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
 
+## Lizenz
+
+Der von R3D entwickelte Quellcode steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Das gilt auch für den entsprechenden Code der [V1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0). Dazu gehören die Lua-Skripte, der eigene Scheibenwischer-Shader, die Python-Modellquellen, das Build-Skript und die Tests.
+
+Du darfst diesen Code unter den Bedingungen der GPLv3 nutzen, ändern und weitergeben. Der Code wird ohne Gewähr bereitgestellt.
+
+Die GPL-Freigabe erstreckt sich nicht auf die beiden Soundpacks und ihre Aufnahmen, Inhalte von GIANTS Software oder sonstige Beiträge Dritter. Für diese Bestandteile gelten die Bedingungen der jeweiligen Rechteinhaber.
+
 ## Für Entwickler
 
 Der Ordner [mod](mod) enthält die spielbaren Dateien. Mit `python3 build.py` (Python ab 3.10) entsteht `build/FS25_R3DTruck.zip`. Danach führt `python3 tests/run.py` mit installiertem Lua die fünf Skripttests für Soundwahl, HUD, Allrad, Scheibenwischer und Zapfwelle aus.
