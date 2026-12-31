@@ -2,7 +2,7 @@
 
 **Mod für Farming Simulator 25 · V1.0.1.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.1/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release v1.0.1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.1)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.1/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release v1.0.1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.1) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
 ![R3D-truck in Orange mit BKT-Agrarbereifung](docs/images/truck.png)
 
