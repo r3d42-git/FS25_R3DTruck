@@ -91,16 +91,16 @@ R3D 1870, Michelin XM47, Mercedes-Benz V10, Hochrohr, hoher Luftfilter und das L
 
 ## Mitwirkende und Hinweise
 
-Fahrzeugaufbau, Innenraum, Ausstattung, Skripte und Abstimmung von **R3D**. Basis des Fahrgestells ist der Volvo FH16 aus dem LS25-Grundspiel von GIANTS Software. Die Abbildungen zeigen Studioansichten und eine HUD-Vorschau. Abgebildete Anhänger gehören nicht zum Lieferumfang.
+Fahrzeugaufbau, Innenraum, Ausstattung, Skripte und Abstimmung von **R3D42**. Basis des Fahrgestells ist der Volvo FH16 aus dem LS25-Grundspiel von GIANTS Software. Die Abbildungen zeigen Studioansichten und eine HUD-Vorschau. Abgebildete Anhänger gehören nicht zum Lieferumfang.
 
 - Cummins 855 aus dem **Engine Sound Pack 5.0** von **Kriechbaum**.
 - Mercedes-Benz V10 aus dem **MB V10 Soundpack V 1.0**, zugeschrieben **joeykiller1000**.
 
-Kostenloser, inoffizieller Mod für Farming Simulator 25 von R3D. GIANTS Software ist für diesen Mod weder verantwortlich noch dessen Herausgeber. Rechte an fremden Inhalten verbleiben bei den jeweiligen Rechteinhabern. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
+Kostenloser, inoffizieller Mod für Farming Simulator 25 von R3D42. GIANTS Software ist für diesen Mod weder verantwortlich noch dessen Herausgeber. Rechte an fremden Inhalten verbleiben bei den jeweiligen Rechteinhabern. [Nutzungsbedingungen von GIANTS Software](https://www.farming-simulator.com/termsAndConditions.php?country=de&lang=de)
 
 ## Lizenz
 
-Der von R3D entwickelte Quellcode steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Das gilt auch für den entsprechenden Code der [V1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0). Dazu gehören die Lua-Skripte, der eigene Scheibenwischer-Shader, die Python-Modellquellen, das Build-Skript und die Tests.
+Der von R3D42 entwickelte Quellcode steht unter der [GNU General Public License, Version 3](LICENSE) (`GPL-3.0-only`). Das gilt auch für den entsprechenden Code der [V1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.0). Dazu gehören die Lua-Skripte, der eigene Scheibenwischer-Shader, die Python-Modellquellen, das Build-Skript und die Tests.
 
 Du darfst diesen Code unter den Bedingungen der GPLv3 nutzen, ändern und weitergeben. Der Code wird ohne Gewähr bereitgestellt.
 

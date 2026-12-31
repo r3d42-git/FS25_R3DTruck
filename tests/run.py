@@ -14,6 +14,7 @@ cases = [
     ("check_truck_pto", "Pto", "1.010", "0.615"),
 ]
 with ZipFile(HERE.parent / "build" / "FS25_R3DTruck.zip") as archive, TemporaryDirectory() as tmp:
+    assert ET.fromstring(archive.read("modDesc.xml")).findtext("author") == "R3D42"
     truck = ET.fromstring(archive.read("r3dTruck.xml"))
     model = ET.fromstring(archive.read("r3dTruck.i3d"))
     cab = truck.findall("baseColorConfigurations/baseColorConfiguration")
