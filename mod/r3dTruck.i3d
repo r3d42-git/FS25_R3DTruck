@@ -20,6 +20,7 @@
     <File filename="r3dTruckPaint_vmask.png" fileId="109" />
     <File filename="$data/shared/window_diffuse.png" fileId="110" />
     <File fileId="111" filename="r3dTruckWipeShader.xml" />
+    <File fileId="112" filename="triordEmaille_diffuse.png" />
   </Files>
   <Materials>
     <Material name="collision" materialId="1" diffuseColor=".5 .5 .5 1" />
@@ -495,6 +496,10 @@
     <Material name="fw_rubber_dry" materialId="108" diffuseColor="0.024 0.027 0.029 1" />
     <Material name="fw_boot_dry" materialId="109" diffuseColor="0.042 0.035 0.029 1" />
     <Material name="fw_red_dry" materialId="110" diffuseColor="0.66 0.018 0.012 1" />
+    <Material name="triordEmaille" materialId="111" diffuseColor="1 1 1 1" specularColor="0.68 1 0">
+      <Texture fileId="112" />
+    </Material>
+    <Material name="triordNickel" materialId="112" diffuseColor="0.36 0.34 0.29 1" specularColor="0.75 1 0.72" />
   </Materials>
   <Shapes externalShapesFile="r3dTruck.i3d.shapes" />
   <Scene>
@@ -673,6 +678,8 @@
           <Shape name="Fahrerhaus_cabDark" shapeId="257" nodeId="589" materialIds="104" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
           <Shape name="Fahrerhaus_boot" shapeId="258" nodeId="590" materialIds="109" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
           <Shape name="Fahrerhaus_headliner" shapeId="259" nodeId="591" materialIds="14" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />
+          <Shape name="TRIORD_L" nodeId="2123" shapeId="549" materialIds="111 112" translation="1.19945 1.828 4.101" rotation="-4.5169853 90.0000000 0" clipDistance="100" collision="false" castsShadows="false" receiveShadows="true" />
+          <Shape name="TRIORD_R" nodeId="2124" shapeId="549" materialIds="111 112" translation="-1.19945 1.828 4.101" rotation="-4.5169853 -90.0000000 0" clipDistance="100" collision="false" castsShadows="false" receiveShadows="true" />
         </TransformGroup>
         <TransformGroup name="FW_Rueckwand" nodeId="592">
           <Shape name="Rueckwand_cabPaint" shapeId="250" nodeId="593" materialIds="29" clipDistance="300" collision="false" castsShadows="true" receiveShadows="true" />

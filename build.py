@@ -26,12 +26,26 @@ def build():
         if path.suffix in {".xml", ".i3d"}:
             ET.fromstring(files[name.as_posix()])
     desc = ET.fromstring(files["modDesc.xml"])
+    brand, = desc.findall("brands/brand")
+    if (desc.findtext("author") != "R3D42" or brand.get("name") != "TRIORD"
+            or brand.get("title") != "TRIORD" or brand.get("image") != "brand_triord.dds"
+            or not files[brand.get("image")].startswith(b"DDS ")):
+        raise ValueError("Invalid TRIORD registration")
     for node in desc.findall("specializations/specialization"):
         if node.attrib["filename"] not in files:
             raise ValueError(node.attrib["filename"])
     for item in desc.findall("storeItems/storeItem"):
         truck = ET.fromstring(files[item.attrib["xmlFilename"]])
+        if truck.findtext("storeData/brand") != "TRIORD":
+            raise ValueError(item.attrib["xmlFilename"])
         scene = truck.findtext("base/filename")
+        model = ET.fromstring(files[scene])
+        if not files["triordEmaille_diffuse.dds"].startswith(b"DDS "):
+            raise ValueError("Missing TRIORD enamel texture")
+        for side in ("L", "R"):
+            badge, = model.findall(f"Scene//Shape[@name='TRIORD_{side}']")
+            if badge.get("collision") != "false":
+                raise ValueError("TRIORD badges must not have collision")
         for entry in (scene, scene + ".shapes", truck.find("base/sounds").attrib["filename"]):
             if entry not in files:
                 raise ValueError(entry)

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <modDesc descVersion="105">
   <author>R3D42</author>
-  <version>1.0.1.0</version>
+  <version>1.1.0.0</version>
   <title>
     <de>R3D-truck</de>
     <en>R3D-truck</en>
@@ -92,6 +92,9 @@ Mercedes Benz V10 Soundpack V1.0 · joeykiller1000</en>
       <specialization name="r3dTruckSound" />
     </type>
   </vehicleTypes>
+  <brands>
+    <brand name="TRIORD" title="TRIORD" image="brand_triord.dds" />
+  </brands>
   <storeItems>
     <storeItem xmlFilename="r3dTruck.xml" />
   </storeItems>

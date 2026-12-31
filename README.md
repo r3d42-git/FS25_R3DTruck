@@ -1,10 +1,12 @@
-# Lizard R3D-truck
+# TRIORD R3D-truck
 
-**Mod für Farming Simulator 25 · V1.0.1.0 · PC und Mac · Einzelspieler**
+**Mod für Farming Simulator 25 · V1.1.0.0 · PC und Mac · Einzelspieler**
 
-[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.0.1/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release v1.0.1](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.1) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
+[Spielbare Mod-ZIP herunterladen](https://github.com/r3d42-git/FS25_R3DTruck/releases/download/v1.1.0/FS25_R3DTruck.zip) · [Modbeschreibung als PDF](docs/R3D-truck.pdf) · [Release v1.1.0](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.1.0) · [Alle R3D-Mods für LS25](https://github.com/r3d42-git/R3D-FS25-Mods)
 
-![R3D-truck in Orange mit BKT-Agrarbereifung](docs/images/truck.png)
+![R3D-truck mit TRIORD-Schild unter dem Spiegelarm](docs/images/TRIORD.png)
+
+Im Shop findest du das Fahrzeug unter **Marken → T → TRIORD**. Auf Fahrer- und Beifahrertür sitzt vorn unter dem Spiegelarm ein rotes Emaille-Schild. Die silberne Triquetta bleibt am Kühlergrill.
 
 Mit dem Kartoffelauflieger vom Feld zum Verkauf, danach mit dem Drehschemel zurück zum Hof. Der R3D-truck zieht beides. Für gezogene Geräte mit Gelenkwelle hat der kurze Zweiachser außerdem eine Heckzapfwelle. Sein klassisches Fahrerhaus kombiniert eine breite Frontscheibe mit analogen Instrumenten und einer Schlafkabine.
 
@@ -12,9 +14,9 @@ Mit dem Kartoffelauflieger vom Feld zum Verkauf, danach mit dem Drehschemel zur�
 
 ## Installation
 
-1. Lade die Datei **FS25_R3DTruck.zip** aus dem [Release](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.0.1) herunter. Die von GitHub angebotenen Quellcode-Archive sind für die Entwicklung gedacht.
+1. Lade die Datei **FS25_R3DTruck.zip** aus dem [Release](https://github.com/r3d42-git/FS25_R3DTruck/releases/tag/v1.1.0) herunter. Die von GitHub angebotenen Quellcode-Archive sind für die Entwicklung gedacht.
 2. Lege die ZIP ungeöffnet in den Ordner `mods` deines LS25-Profils. Behalte nur eine Version des Trucks im Ordner.
-3. Aktiviere **R3D-truck** bei der Spielstandauswahl. Im Shop findest du ihn unter **Fahrzeuge → LKW → Lizard R3D-truck**.
+3. Aktiviere **R3D-truck** bei der Spielstandauswahl. Im Shop findest du ihn unter **Fahrzeuge → LKW → TRIORD R3D-truck**.
 
 Das Grundspiel genügt. Beide Sounds sind enthalten. Der Mod verwendet Lua-Skripte und ist für Einzelspieler auf PC und Mac ausgelegt.
 
